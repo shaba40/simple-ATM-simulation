@@ -1,7 +1,7 @@
 balance=int(input("your balance is: "))
 option=0
 while  option!=4:
-    option=int(input("chose another number"))
+    option=int(input("chose a number between 1-4"))
     if option==1:
         print(f"your balance is {balance}")
     elif option==2:
